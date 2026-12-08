@@ -1,6 +1,6 @@
 [project]
 name = "warp-mixed-precision"
-version = "0.1.0"
+version = "1.0.1"
 description = "Mixed-precision Krylov solves in NVIDIA Warp on a field with a large offset: float32 working precision against iterative refinement."
 requires-python = ">=3.12"
 license = { text = "Apache-2.0" }
