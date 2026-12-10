@@ -222,6 +222,6 @@ installed on the system, independent of the Warp environment above):
 
 The half-ULP `float32` stagnation deadzone on a `288 K` background and iterative defect-correction residual contraction are machine-checked constructively in [`Finitum/Precision.lean`](https://github.com/Scientia-finita/proofs/blob/main/Finitum/Precision.lean) (0 `sorry`, 0 `Classical.choice`).
 
-Apache-2.0 licence, the same as NVIDIA Warp, so code from here can move into Warp without a licence change.
+Apache-2.0 license, the same as NVIDIA Warp, so code from here can move into Warp without a license change.
 
 **Author:** [Zuhal Karadavut (Zuhal Sicim · @zuhalsicim)](https://zuhalsicimkaradavut.com)
